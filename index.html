@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <input type="password" id="userPass" placeholder="Enter Password">
+
+    <button onclick="checkSecurity()">Login</button>
+
+    <p id="result"></p>
+
+    <script>
+        function checkSecurity() {
+            // Get what the user typed
+            let pass = document.getElementById("userPass").value;
+
+            // Check the length (Security Check)
+            if (pass.length < 8) {
+                document.getElementById("result").innerText = "WEAK";
+                document.getElementById("result").style.color = "red";
+            } else {
+                document.getElementById("result").innerText = "STRONG";
+                document.getElementById("result").style.color = "green";
+            }
+        }
+    </script>
+
+</body>
+</html>
